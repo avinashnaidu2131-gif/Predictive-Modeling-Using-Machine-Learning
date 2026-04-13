@@ -1,20 +1,15 @@
-# Netflix Data Cleaning & Visualization
+# Predictive Modeling Using Machine Learning
 
 ## Objective
-Analyze Netflix dataset to uncover trends and insights.
+Predict loan approval using classification algorithms.
 
-## Tools Used
-- Python
-- Pandas
-- Matplotlib
-- Seaborn
+## Algorithms Used
+- Decision Tree
+- Random Forest
 
-## Key Tasks
-- Data Cleaning
-- Handling Missing Values
-- Visualization
+## Evaluation
+- Accuracy Score
+- Confusion Matrix
 
-## Key Insights
-- Movies dominate over TV Shows
-- Content growth increased after 2015
-- USA produces most content
+## Result
+Random Forest performed better with higher accuracy.
